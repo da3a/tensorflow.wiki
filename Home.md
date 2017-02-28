@@ -6,3 +6,6 @@ https://www.python.org/downloads/release/python-353/
 install tensorflow
 https://www.tensorflow.org/install/install_windows
 
+
+Examples
+https://www.tensorflow.org/tutorials/mandelbrot
